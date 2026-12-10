@@ -230,13 +230,14 @@ main {
   display: grid;
   grid-template-columns: 1.50fr 1.25fr;
   gap: var(--hero-gap);
-  align-self: start;
+  align-items: start;
 }
 
 .profil-ramme {
   background-color: var(--color-surface);
   padding: 30px;
   border-radius: 16px;
+  margin-top: 5px;
 }
 
 .profil-ramme img {
@@ -244,6 +245,7 @@ main {
   display: block;
   border-radius: 12px;
 }
+
 .intro-tekst h1 {
     font-family: var(--font-primary);
     font-size: var(--font-size-heading);
