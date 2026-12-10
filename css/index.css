@@ -260,7 +260,7 @@ main {
     color: var(--color-text-muted);
     line-height: 1.2;
     margin: 0 0 var(--text-gap-medium);
-    max-width: 45ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
+    max-width: 55ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
 }
 
 .intro-tekst .tekst {
@@ -269,7 +269,7 @@ main {
     color: var(--color-text);
     line-height: 1.2;
     margin: 0 0 var(--text-gap-medium);
-    max-width: 45ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
+    max-width: 55ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
 }
 
 /* Kuffert-kort */
