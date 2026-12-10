@@ -111,7 +111,7 @@ nav ul {
 nav a {
     text-decoration: none;
     color: var(--color-text);
-    font-size: var(--font-size-nav);
+    font-size: var(--font-size-body);
     font-weight: bold;
 }
 
@@ -366,6 +366,7 @@ color: var(--color-primary);
   color: var(--color-primary);
   font-family: var(--font-secondary);
   font-size: var(--font-size-subheading);
+  font-weight: normal;
   margin: 0 0 var(--text-gap-small);
   max-width: 25ch;
 }
