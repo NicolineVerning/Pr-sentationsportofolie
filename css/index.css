@@ -1,0 +1,681 @@
+/* =================================
+   1. ROOT – DESIGNVÆRDIER
+================================= */
+
+:root {
+
+    /* Farver */
+    --color-background: #F5F0E7;
+    --color-surface: #DCD1BF;
+    --color-primary: #557B3F;
+    --color-accent: #FF5900;
+    --color-text: #000000;
+    --color-text-muted: #557B3F;
+    --color-button-text: #FFFFFF;
+
+    /* Skrifttyper */
+    --font-primary: 'Paytone One', sans-serif;
+    --font-secondary: 'Afacad', sans-serif;
+
+    /* Skriftstørrelser */
+    --font-size-heading: 56px;
+    --font-size-body: 20px;
+    --font-size-subheading: 24px;
+    --font-size-logo: 28px;
+    --font-size-nav: 16px;
+
+    /* Sideafstande */
+    --page-padding: 80px;
+
+    /* Afstande */
+    --spacing-standard: 20px;
+    --hero-gap: 40px;
+    --text-gap-small: 16px;
+    --text-gap-medium: 24px;
+    --text-gap-large: 32px;
+    --nav-gap: 40px;
+    --page-top: 50px;
+
+    /* Kanter */
+    --border-radius: 8px;
+    --button-radius: 40px;
+}
+
+
+/* =================================
+   2. GENERELLE INDSTILLINGER
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    font-family: var(--font-secondary);
+    color: var(--color-text);
+}
+
+
+/* =================================
+   3. HEADER
+================================= */
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px var(--page-padding);
+    background-color: var(--color-background);
+}
+
+/* Logo */
+
+.logo-billede {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+/* Dit navn */
+
+.navn {
+    flex: 1;
+}
+
+.navn a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-logo);
+    font-weight: bold;
+}
+
+.navn a:hover {
+    color: var(--color-accent);
+}
+
+
+/* Navigation */
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: var(--nav-gap);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-size: var(--font-size-nav);
+    font-weight: bold;
+}
+
+nav a.active {
+    color: var(--color-text);
+    font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 30px;
+}
+
+nav a:hover {
+    color: var(--color-accent);
+}
+
+
+/* =================================
+   4. HERO SEKTION
+================================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: var(--hero-gap);
+}
+
+/* Hero tekst */
+
+.hero-tekst {
+    max-width: 500px;
+    min-height: 80vh;
+}
+
+/* Lille overskrift */
+
+.overskrift-lille {
+    color: var(--color-primary);
+    font-family: var(--font-secondary);
+    font-size: var(--font-size-subheading);
+    margin: 0 0 var(--text-gap-small);
+}
+
+/* Hovedoverskrift */
+
+.hero-tekst h1 {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-heading);
+    color: var(--color-text);
+    line-height: 1.2;
+    margin: 0 0 var(--text-gap-medium);
+}
+
+/* Brødtekst */
+
+.broedtekst {
+    font-family: var(--font-secondary);
+    font-size: var(--font-size-body);
+    line-height: 1.5;
+    margin: 0 0 var(--text-gap-large);
+    max-width: 450px;
+    color: var(--color-text);
+}
+
+
+/* Hero billede */
+
+.hero-billede {
+    height: 100%;
+}
+
+.hero-billede img {
+    width: 100%; 
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+/* =================================
+   5. KNAPPER
+================================= */
+
+.knap {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-button-text);
+    text-decoration: none;
+    font-family: var(--font-secondary);
+    font-weight: bold;
+
+    padding: 12px 24px;
+
+    border-radius: var(--button-radius);
+    transition: background-color 0.3s;
+}
+
+.knap:hover {
+    background-color: #C94F1E;
+}
+
+
+/* CSS til om mig siden*/
+
+/* Luft ind til kanten, så indholdet får samme afstand som headeren */
+
+main {
+  padding: var(--page-top) var(--page-padding) 80px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--text-gap-large);
+}
+
+/* Øverst: tekst + portræt */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.50fr 1.25fr;
+  gap: var(--hero-gap);
+  align-self: start;
+}
+
+.profil-ramme {
+  background-color: var(--color-surface);
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.profil-ramme img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+.intro-tekst h1 {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-heading);
+    color: var(--color-text);
+    line-height: 1.2;
+    margin: 0 0 var(--text-gap-medium);
+}
+
+.intro-tekst p {
+    font-family: var(--font-secondary);
+    font-size: var(--font-size-subheading);
+    color: var(--color-text-muted);
+    line-height: 1.2;
+    margin: 0 0 var(--text-gap-medium);
+    max-width: 45ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
+}
+
+.intro-tekst .tekst {
+    font-family: var(--font-secondary);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    line-height: 1.2;
+    margin: 0 0 var(--text-gap-medium);
+    max-width: 45ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
+}
+
+/* Kuffert-kort */
+
+.kuffert-kort {
+  background-color: var(--color-surface);
+  padding: 25px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 80px; /* Ændre gab mellem portræt og kuffert */
+  flex-direction: row-reverse;
+}
+
+.kuffert-kort img {
+height: 430px;
+margin-top: -90px;
+align-self: flex-end;
+margin-bottom: -30px;
+}
+
+.kuffert-tekst h3 {
+  color: var(--color-primary);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-subheading);
+  margin: 0 0 var(--text-gap-small);
+  max-width: 25ch;
+}
+
+.kuffert-tekst h2 {
+  color: var(--color-text);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-subheading);
+  margin: 0 0 var(--text-gap-medium);
+  max-width: 45ch;
+}
+
+.kuffert-tekst .tekst1 {
+  color: var(--color-text);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-body);
+  margin: 0 0 var(--text-gap-small);
+  max-width: 45ch;
+ 
+}
+
+/* De to kort ved siden af hinanden */
+
+.to-kort {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--text-gap-large);
+}
+
+.lille-kort {
+  background-color: var(--color-surface);
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.lille-kort img {
+height: 430px;
+object-fit: cover;
+}
+
+.lille-kort h3 {
+color: var(--color-primary);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-subheading);
+  margin: 0 0 var(--text-gap-small);
+  max-width: 25ch;
+}
+
+.lille-kort h2 {
+  color: var(--color-text);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-subheading);
+  margin: 0 0 var(--text-gap-medium);
+  max-width: 45ch;
+}
+
+.kuffert-tekst .tekst2 {
+  color: var(--color-text);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-body);
+  margin: 0 0 var(--text-gap-small);
+  max-width: 45ch;
+}
+
+/* CSS til projekt siden ( projekter.html ) */ 
+
+.projekt-tekst h3 {
+  color: var(--color-primary);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-subheading);
+  margin: 0 0 var(--text-gap-small);
+  max-width: 25ch;
+}
+
+.projekt-tekst h2 {
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  font-size: var(--font-size-heading);
+  margin: 0 0 var(--text-gap-medium);
+  max-width: 45ch;
+}
+
+.projekt-tekst p {
+color: var(--color-text);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-body);
+  margin: 0 0 60px;
+  max-width: 60ch;
+}
+
+.card-projekter {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap:var(--text-gap-large);
+}
+
+.card {
+background-color: var(--color-surface);
+border-radius: 16px;
+overflow: hidden;
+}
+
+.projekt-billede {
+  position: relative;
+  justify-self: end;
+  margin-right: 25px;
+  max-width: 400px;
+}
+
+.projekt-billede img {
+  margin-right: 0;
+}
+
+.projekt-billede .stempel {
+  position: absolute;
+  top: 48%;
+  left: 65%;
+  width: 60%;
+  transform: translate(-50%, -50%);
+}
+
+
+.card img {
+width: 100%;
+height: auto;
+}
+
+.card-content {
+padding: 16px;
+}
+
+.card-content h2 {
+  color: var(--color-primary);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-subheading);
+  margin: 0 0 var(--text-gap-small);
+  max-width: 25ch;
+}
+
+.card-content p {
+  color: var(--color-text);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-body);
+  margin: 0 0 var(--text-gap-small);
+  max-width: 45ch; 
+}
+
+.card-content .btn {
+display: inline-block;
+padding: 8px 16px;
+background-color: var(--color-accent);
+text-decoration: none;
+border-radius: 4px;
+margin-top: 16px;
+color: var(--color-button-text)
+}
+
+/* CSS til kontaktsiden */ 
+
+/* Selve Rammen */
+
+.boardingpas {
+  display: flex;
+  max-width: 1050px;
+  margin-top: var(--text-gap-large);
+}
+
+.pas-hoved {
+  flex: 3;
+  background-color: var(--color-button-text);
+  border-radius: 24px 0 0 24px;
+  overflow: hidden;
+}
+
+.pas-afrivning {
+  flex: 1;
+  background-color: var(--color-button-text);
+  border-left: 2px dashed var(--color-text);
+  border-radius: 0 24px 24px 0;
+  overflow: hidden;
+}
+
+.pas-bjaelke {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: var(--color-accent);
+  color: var(--color-button-text);
+  padding: 16px 24px;
+  letter-spacing: 0.15em;
+}
+
+.pas-bjaelke img {
+  height: 36px;
+}
+
+/* CSS Indhold til hovedbilleten */ 
+
+.pas-krop {
+  display: flex;
+  gap: 24px;
+  padding: 20px 24px;
+}
+
+.stregkode {
+  height: 250px;
+}
+
+.pas-info {
+  flex: 1;
+}
+
+.pas-titel {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 2px solid var(--color-text);
+  margin-bottom: var(--text-gap-medium);
+}
+
+.pas-titel h2 {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-subheading);
+}
+
+.pas-status {
+  color: var(--color-text);
+}
+
+.pas-felter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-transform: uppercase;
+  margin-bottom: var(--text-gap-medium);
+}
+
+.pas-felter dd {
+  margin: 0;
+}
+
+.pas-kontakt dd {
+color: var(--color-accent);
+}
+
+/* CSS til afrivningen */
+
+.pas-afrivning .pas-bjaelke {
+  font-size: 14px;
+}
+
+.pas-portraet {
+  width: 100%;
+  padding: 16px;
+  border-radius: 28px;
+}
+
+.kontakt1 {
+    color: var(--color-primary);
+    font-family: var(--font-secondary);
+    font-size: var(--font-size-subheading);
+    margin: 0 0 var(--text-gap-small);
+}
+
+/* CSS til overskriften */
+
+/* Hovedoverskrift */
+
+.kontakt-tekst h1 {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-heading);
+    color: var(--color-text);
+    line-height: 1.2;
+    margin: 0 0 var(--text-gap-medium);
+}
+
+/* Brødtekst */
+
+.broedtekst-kontakt {
+    font-family: var(--font-secondary);
+    font-size: var(--font-size-body);
+    line-height: 1.5;
+    margin: 0 0 var(--text-gap-medium);
+    max-width: 450px;
+    color: var(--color-text);
+}
+
+/* CSS til projektsiderne */
+
+.projekt-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--hero-gap);
+  align-self: start;
+}
+
+.projekt-hero img {
+max-width: 400px;
+justify-self: end;
+margin-right: -45px;
+}
+
+.projekt-info {
+  background-color: var(--color-button-text);
+  border-radius: 24px;
+  overflow: hidden;
+  max-width: 1500px;
+}
+
+.overskrift-lille .projekt-design {
+    color: var(--color-primary);
+    font-family: var(--font-secondary);
+    font-size: var(--font-size-subheading);
+    margin: 0 0 var(--text-gap-small);
+}
+
+.projekt-design h1 {
+   font-family: var(--font-primary);
+    font-size: var(--font-size-heading);
+    color: var(--color-text);
+    line-height: 1.2;
+    margin: 0 0 var(--text-gap-medium);
+}
+
+.info-bjaelke {
+  background-color: var(--color-accent);
+  color: var(--color-button-text);
+  padding: 8px 20px;
+  line-height: 1.2;
+  letter-spacing: 0.15em;
+}
+
+/* Listen: tre lige store kolonner */
+.info-felter {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 12px 0;
+}
+
+/* Hvert par (dt + dd): en lille blok */
+.info-felter div {
+  display: grid;
+  justify-content: start;   /* blokken står midt i kolonnen */
+  justify-items: start;      /* navn og værdi starter samme sted */
+  padding: 4px 20px;
+}
+
+/* Stiplede streger mellem kolonnerne */
+.info-felter div + div {
+  border-left: 2px dashed var(--color-text-muted);
+}
+
+/* Navn og værdi */
+.info-felter dt {
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: 2px;
+}
+
+.info-felter dd {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.projekt-beskrivelse {
+  background-color: var(--color-surface);
+  padding: 25px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px; /* Ændre gab mellem portræt og kuffert */
+  flex-direction: row-reverse;
+}
+
+.kort-billede { position: relative; }
+
+.kort-billede .stempel {
+  position: absolute;
+  top: 48%;
+  left: 57%;
+  width: 60%;
+  transform: translate(-50%, -50%);
+}
