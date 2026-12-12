@@ -1027,6 +1027,27 @@ nav a.aktiv {
   }
 }
 
+/* Media query stempeler */ 
+/* Stempler: kun iPad Mini-størrelse */
+
+@media (min-width: 601px) and (max-width: 820px) {
+
+  /* Alle stempler sidder for lavt, så de løftes først samlet */
+  .projekt-billede .stempel {
+    top: 36%;
+  }
+
+  /* Finjustering af dem, der skal længere op */
+  .projekt-billede .stempel-pentool { top: 32%; }
+  .projekt-billede .stempel-fotoredigering { top: 35%; }
+  .projekt-billede .stempel-flyers    { top: 39%; }
+  
+  /* Resten tunes i DevTools */
+  .projekt-billede .stempel-roentgen { top: 35%; }
+  .projekt-billede .stempel-karakter { top: 35%; }
+  .projekt-billede .stempel-plakat   { top: 29%; }
+}
+
 /* Media query mobil */
 
 @media (max-width: 600px) {
