@@ -879,6 +879,156 @@ nav a.aktiv {
 
 /* Media Query */ 
 
+@media (max-width: 1100px) {
+
+  :root {
+    --page-padding: 40px;
+    --hero-gap: 32px;
+    --nav-gap: 28px;
+    --font-size-heading: 40px;   /* ændret fra 44px */
+    --font-size-subheading: 22px;
+    --font-size-body: 18px;
+  }
+
+  .card-projekter { grid-template-columns: 1fr 1fr; }
+  .kuffert-kort { margin-top: 40px; }
+  .kuffert-kort img { height: 340px; margin-top: -50px; }
+  .lille-kort { padding: 24px; }
+  .slider img { height: 320px; }
+  .pas-krop { gap: 16px; }
+  .pas-felter dd { overflow-wrap: anywhere; }
+
+
+  /* NYE REGLER: indsæt her */
+  .projekt-hero {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  }
+
+  .projekt-billede {
+    margin-right: 0;
+    max-width: 100%;
+  }
+
+  .projekt-billede img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  h1 {
+    overflow-wrap: anywhere;
+  }
+
+  #kasse {
+    min-height: calc(100vh - 90px);
+    justify-content: center;
+  }
+
+  .hero-tekst {
+    min-height: auto;
+  }
+
+}   /* ← her slutter tablet-blokken */
+
+/* Media query mini tablet */
+
+@media (max-width: 820px) {
+
+  /* Projektkort: to kolonner i stedet for tre */
+  .card-projekter {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Boardingpas: samme stablede design som på mobil */
+  .boardingpas {
+    flex-direction: column;
+    background-color: var(--color-button-text);
+    border-radius: 24px;
+    overflow: hidden;
+  }
+
+  .pas-hoved,
+  .pas-krop,
+  .pas-info,
+  .pas-afrivning,
+  picture {
+    display: contents;
+  }
+
+  .pas-hoved > .pas-bjaelke {
+    order: 1;
+  }
+
+  .pas-titel {
+    order: 2;
+    margin: 20px 20px 16px;
+  }
+
+  .pas-felter {
+    margin: 0 20px 20px;
+  }
+
+  .pas-felter:not(.pas-kontakt) {
+    order: 3;
+  }
+
+  .pas-afrivning .pas-bjaelke {
+    order: 4;
+    position: relative;
+    margin-top: 8px;
+    border-top: 2px dashed var(--color-text);
+  }
+
+  .pas-afrivning .pas-bjaelke::before,
+  .pas-afrivning .pas-bjaelke::after {
+    content: "";
+    position: absolute;
+    top: -14px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--color-background);
+  }
+
+  .pas-afrivning .pas-bjaelke::before {
+    left: -12px;
+  }
+
+  .pas-afrivning .pas-bjaelke::after {
+    right: -12px;
+  }
+
+  .pas-kontakt {
+    order: 5;
+    margin: 20px 20px 4px;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+    row-gap: 8px;
+  }
+
+  .pas-kontakt dt:nth-of-type(1),
+  .pas-kontakt dd:nth-of-type(1) {
+    order: 1;
+  }
+
+  .pas-felter dd {
+    overflow-wrap: anywhere;
+  }
+
+  .pas-portraet {
+    order: 6;
+  }
+
+  .stregkode {
+    order: 7;
+    width: calc(100% - 40px);
+    height: 90px;
+    margin: 4px 20px 20px;
+    object-fit: contain;
+  }
+}
+
+/* Media query mobil */
+
 @media (max-width: 600px) {
 
   /* 1. Variabler: mindre luft og mindre tekst overalt */
@@ -1024,95 +1174,5 @@ nav a.aktiv {
   .kontaktknap {
     grid-column: 1 / -1;
     order: -1;
-  }
-
-  /* 9. Boardingpas: nyt mobildesign */
-  .boardingpas {
-    background-color: var(--color-button-text);
-    border-radius: 24px;
-    overflow: hidden;
-  }
-
-  /* Ydre bokse forsvinder, så indholdet kan sorteres frit */
-  .pas-hoved,
-  .pas-krop,
-  .pas-info,
-  .pas-afrivning, 
-  picture {
-    display: contents;
-  }
-
-  .pas-hoved > .pas-bjaelke {
-    order: 1;
-  }
-
-  .pas-titel {
-    order: 2;
-    margin: 20px 20px 16px;
-  }
-
-  .pas-felter {
-    margin: 0 20px 20px;
-  }
-
-  .pas-felter:not(.pas-kontakt) {
-    order: 3;
-  }
-
-  .pas-afrivning .pas-bjaelke {
-    order: 4;
-    position: relative;
-    margin-top: 8px;
-    border-top: 2px dashed var(--color-text);
-  }
-
-  /* De to halvcirkler i rivelinjen */
-  .pas-afrivning .pas-bjaelke::before,
-  .pas-afrivning .pas-bjaelke::after {
-    content: "";
-    position: absolute;
-    top: -14px;
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    background-color: var(--color-background);
-  }
-
-  .pas-afrivning .pas-bjaelke::before {
-    left: -12px;
-  }
-
-  .pas-afrivning .pas-bjaelke::after {
-    right: -12px;
-  }
-
-  .pas-kontakt {
-    order: 5;
-    margin: 20px 20px 4px;
-    grid-template-columns: auto 1fr;
-    column-gap: 16px;
-    row-gap: 8px;
-  }
-
-  /* Mail først, derefter mobilnummer */
-  .pas-kontakt dt:nth-of-type(1),
-  .pas-kontakt dd:nth-of-type(1) {
-    order: 1;
-  }
-
-  .pas-felter dd {
-    overflow-wrap: anywhere;
-  }
-
-  .pas-portraet {
-    order: 6;
-  }
-
-  .stregkode {
-    order: 7;
-    width: calc(100% - 40px);
-    height: 90px;
-    margin: 4px 20px 20px;
-    object-fit: contain;
   }
 }
