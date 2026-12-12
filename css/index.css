@@ -211,24 +211,46 @@ nav a:hover {
 }
 
 .tilbageknap {
-    display: inline-block;
-    background-color: var(--color-accent);
-    color: var(--color-button-text);
-    text-decoration: none;
-    font-family: var(--font-secondary);
-    font-weight: bold;
-    padding: 12px 24px;
-    border-radius: var(--button-radius);
-    transition: background-color 0.3s;
+  display: inline-block;
+  background-color: transparent;
+  color: var(--color-accent);
+  border: 3px solid var(--color-accent);
+  text-decoration: none;
+  font-family: var(--font-secondary);
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: var(--button-radius);
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
 }
 
 .tilbageknap:hover {
-    background-color: #C94F1E;
+  background-color: #C94F1E;
+  border-color: #C94F1E;
+  color: var(--color-button-text);
 }
 
 .næsteknap {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--color-accent);
+  border: 3px solid var(--color-accent);
+  text-decoration: none;
+  font-family: var(--font-secondary);
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: var(--button-radius);
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.næsteknap:hover {
+  background-color: #C94F1E;
+  border-color: #C94F1E;
+  color: var(--color-button-text);
+}
+
+.kontaktknap {
     display: inline-block;
-    background-color: var(--color-accent);
+    background-color: var(--color-primary);
     color: var(--color-button-text);
     text-decoration: none;
     font-family: var(--font-secondary);
@@ -238,8 +260,8 @@ nav a:hover {
     transition: background-color 0.3s;
 }
 
-.næsteknap:hover {
-    background-color: #C94F1E;
+.kontaktknap:hover {
+    background-color: #446232;
 }
 
 .side-navigation {
@@ -248,7 +270,9 @@ nav a:hover {
   margin-top: 32px;
 }
 
-
+html {
+  scroll-behavior: smooth;
+}
 
 /* CSS til om mig siden*/
 
@@ -841,4 +865,254 @@ margin-right: -45px;
 
 .lille-kort .toilet-billede {
   margin-top: auto;
+}
+
+/* Linjer under menupunkter */
+
+nav a.aktiv {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Media Query */ 
+
+@media (max-width: 600px) {
+
+  /* 1. Variabler: mindre luft og mindre tekst overalt */
+  :root {
+    --page-padding: 20px;
+    --page-top: 24px;
+    --hero-gap: 24px;
+    --text-gap-large: 24px;
+    --nav-gap: 20px;
+    --font-size-heading: 32px;
+    --font-size-subheading: 18px;
+    --font-size-body: 16px;
+    --font-size-logo: 20px;
+  }
+
+  /* 2. Ingen sidelæns scroll */
+  img {
+    max-width: 100%;
+  }
+
+  main > * {
+    min-width: 0;
+  }
+
+  body {
+    overflow-x: hidden; /* sikkerhedsnet */
+  }
+
+  /* 3. Header: logo og navn øverst, menu under */
+  header {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .logo-billede {
+    height: 44px;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  /* 4. To kolonner bliver til én */
+  .hero,
+  .intro,
+  .to-kort,
+  .card-projekter,
+  .projekt-hero,
+  .info-felter {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .info-felter div + div {
+    border-left: none;
+    border-top: 2px dashed var(--color-text-muted);
+  }
+
+  /* 5. Rækker bliver til kolonner */
+  .kuffert-kort,
+  .projekt-beskrivelse,
+  .boardingpas {
+    flex-direction: column;
+  }
+
+  .beskrivelse-tekst,
+  .slider {
+    flex: none;
+    width: 100%;
+  }
+
+  .slider img {
+    height: 300px;
+  }
+
+  /* 6. Forside: knappen står under billedet, som i Figma */
+  .hero {
+    gap: 0;
+  }
+
+  .hero-tekst {
+    display: contents;
+  }
+
+  .broedtekst,
+  .broedtekst-kontakt {
+    max-width: none;
+  }
+
+  .hero-billede {
+    order: 1;
+    height: auto;
+    margin-bottom: 24px;
+  }
+
+  .hero .knap {
+    order: 2;
+    justify-self: start;
+  }
+
+  /* 7. Om mig */
+  .profil-ramme {
+    padding: 16px;
+  }
+
+  .kuffert-kort {
+    margin-top: 0;
+    padding: 20px;
+  }
+
+  .kuffert-kort img {
+    width: 70%;
+    height: auto;
+    margin: 16px 0 0;
+    align-self: center;
+  }
+
+  .lille-kort {
+    padding: 20px;
+  }
+
+  /* 8. Projektsider: label og knapper */
+  .projekt-billede {
+    justify-self: center;
+    margin-right: 0;
+    max-width: 280px;
+  }
+
+  .projekt-billede img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .side-navigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .side-navigation a {
+    text-align: center;
+  }
+
+  .kontaktknap {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+
+  /* 9. Boardingpas: nyt mobildesign */
+  .boardingpas {
+    background-color: var(--color-button-text);
+    border-radius: 24px;
+    overflow: hidden;
+  }
+
+  /* Ydre bokse forsvinder, så indholdet kan sorteres frit */
+  .pas-hoved,
+  .pas-krop,
+  .pas-info,
+  .pas-afrivning, 
+  picture {
+    display: contents;
+  }
+
+  .pas-hoved > .pas-bjaelke {
+    order: 1;
+  }
+
+  .pas-titel {
+    order: 2;
+    margin: 20px 20px 16px;
+  }
+
+  .pas-felter {
+    margin: 0 20px 20px;
+  }
+
+  .pas-felter:not(.pas-kontakt) {
+    order: 3;
+  }
+
+  .pas-afrivning .pas-bjaelke {
+    order: 4;
+    position: relative;
+    margin-top: 8px;
+    border-top: 2px dashed var(--color-text);
+  }
+
+  /* De to halvcirkler i rivelinjen */
+  .pas-afrivning .pas-bjaelke::before,
+  .pas-afrivning .pas-bjaelke::after {
+    content: "";
+    position: absolute;
+    top: -14px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--color-background);
+  }
+
+  .pas-afrivning .pas-bjaelke::before {
+    left: -12px;
+  }
+
+  .pas-afrivning .pas-bjaelke::after {
+    right: -12px;
+  }
+
+  .pas-kontakt {
+    order: 5;
+    margin: 20px 20px 4px;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+    row-gap: 8px;
+  }
+
+  /* Mail først, derefter mobilnummer */
+  .pas-kontakt dt:nth-of-type(1),
+  .pas-kontakt dd:nth-of-type(1) {
+    order: 1;
+  }
+
+  .pas-felter dd {
+    overflow-wrap: anywhere;
+  }
+
+  .pas-portraet {
+    order: 6;
+  }
+
+  .stregkode {
+    order: 7;
+    width: calc(100% - 40px);
+    height: 90px;
+    margin: 4px 20px 20px;
+    object-fit: contain;
+  }
 }
