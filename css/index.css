@@ -201,9 +201,7 @@ nav a:hover {
     text-decoration: none;
     font-family: var(--font-secondary);
     font-weight: bold;
-
     padding: 12px 24px;
-
     border-radius: var(--button-radius);
     transition: background-color 0.3s;
 }
@@ -211,6 +209,45 @@ nav a:hover {
 .knap:hover {
     background-color: #C94F1E;
 }
+
+.tilbageknap {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-button-text);
+    text-decoration: none;
+    font-family: var(--font-secondary);
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: var(--button-radius);
+    transition: background-color 0.3s;
+}
+
+.tilbageknap:hover {
+    background-color: #C94F1E;
+}
+
+.næsteknap {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-button-text);
+    text-decoration: none;
+    font-family: var(--font-secondary);
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: var(--button-radius);
+    transition: background-color 0.3s;
+}
+
+.næsteknap:hover {
+    background-color: #C94F1E;
+}
+
+.side-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+}
+
 
 
 /* CSS til om mig siden*/
@@ -453,6 +490,7 @@ border-radius: 4px;
 margin-top: 16px;
 color: var(--color-button-text)
 }
+
 
 /* CSS til kontaktsiden */ 
 
@@ -782,4 +820,25 @@ margin-right: -45px;
 
 .roentgen-check:checked + .roentgen-label::after {
   transform: translateX(24px);
+}
+
+/* Toilettasken */
+
+.lille-kort .toilet-billede {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.lille-kort {
+  display: flex;
+  flex-direction: column;
+}
+
+.lille-kort .roentgen-label {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.lille-kort .toilet-billede {
+  margin-top: auto;
 }
