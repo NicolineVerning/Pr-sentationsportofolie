@@ -590,6 +590,7 @@ color: var(--color-button-text)
 
 .pas-felter {
   display: grid;
+  align-items: flex-end;
   grid-template-columns: 1fr 1fr;
   text-transform: uppercase;
   margin-bottom: var(--text-gap-medium);
