@@ -1,10 +1,6 @@
-/* =================================
-   1. ROOT – DESIGNVÆRDIER
-================================= */
 
 :root {
 
-    /* Farver */
     --color-background: #F5F0E7;
     --color-surface: #DCD1BF;
     --color-primary: #557B3F;
@@ -13,21 +9,20 @@
     --color-text-muted: #557B3F;
     --color-button-text: #FFFFFF;
 
-    /* Skrifttyper */
     --font-primary: 'Paytone One', sans-serif;
     --font-secondary: 'Afacad', sans-serif;
 
-    /* Skriftstørrelser */
+
     --font-size-heading: 56px;
     --font-size-body: 20px;
     --font-size-subheading: 24px;
     --font-size-logo: 28px;
     --font-size-nav: 16px;
 
-    /* Sideafstande */
+  
     --page-padding: 80px;
 
-    /* Afstande */
+  
     --spacing-standard: 20px;
     --hero-gap: 40px;
     --text-gap-small: 16px;
@@ -36,15 +31,9 @@
     --nav-gap: 40px;
     --page-top: 50px;
 
-    /* Kanter */
     --border-radius: 8px;
     --button-radius: 40px;
 }
-
-
-/* =================================
-   2. GENERELLE INDSTILLINGER
-================================= */
 
 * {
     box-sizing: border-box;
@@ -57,11 +46,6 @@ body {
     color: var(--color-text);
 }
 
-
-/* =================================
-   3. HEADER
-================================= */
-
 header {
     display: flex;
     align-items: center;
@@ -70,15 +54,11 @@ header {
     background-color: var(--color-background);
 }
 
-/* Logo */
-
 .logo-billede {
     height: 60px;
     width: auto;
     display: block;
 }
-
-/* Dit navn */
 
 .navn {
     flex: 1;
@@ -95,9 +75,6 @@ header {
 .navn a:hover {
     color: var(--color-accent);
 }
-
-
-/* Navigation */
 
 nav ul {
     display: flex;
@@ -126,11 +103,6 @@ nav a:hover {
     color: var(--color-accent);
 }
 
-
-/* =================================
-   4. HERO SEKTION
-================================= */
-
 .hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -138,14 +110,10 @@ nav a:hover {
     gap: var(--hero-gap);
 }
 
-/* Hero tekst */
-
 .hero-tekst {
     max-width: 500px;
     min-height: 80vh;
 }
-
-/* Lille overskrift */
 
 .overskrift-lille {
     color: var(--color-primary);
@@ -153,8 +121,6 @@ nav a:hover {
     font-size: var(--font-size-subheading);
     margin: 0 0 var(--text-gap-small);
 }
-
-/* Hovedoverskrift */
 
 .hero-tekst h1 {
     font-family: var(--font-primary);
@@ -164,7 +130,6 @@ nav a:hover {
     margin: 0 0 var(--text-gap-medium);
 }
 
-/* Brødtekst */
 
 .broedtekst {
     font-family: var(--font-secondary);
@@ -174,9 +139,6 @@ nav a:hover {
     max-width: 450px;
     color: var(--color-text);
 }
-
-
-/* Hero billede */
 
 .hero-billede {
     height: 100%;
@@ -190,9 +152,6 @@ nav a:hover {
     display: block;
 }
 
-/* =================================
-   5. KNAPPER
-================================= */
 
 .knap {
     display: inline-block;
@@ -276,16 +235,12 @@ html {
 
 /* CSS til om mig siden*/
 
-/* Luft ind til kanten, så indholdet får samme afstand som headeren */
-
 main {
   padding: var(--page-top) var(--page-padding) 80px;
   display: flex;
   flex-direction: column;
   gap: var(--text-gap-large);
 }
-
-/* Øverst: tekst + portræt */
 
 .intro {
   display: grid;
@@ -321,7 +276,7 @@ main {
     color: var(--color-text-muted);
     line-height: 1.2;
     margin: 0 0 var(--text-gap-medium);
-    max-width: 55ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
+    max-width: 55ch; 
 }
 
 .intro-tekst .tekst {
@@ -330,7 +285,7 @@ main {
     color: var(--color-text);
     line-height: 1.2;
     margin: 0 0 var(--text-gap-medium);
-    max-width: 55ch; /* Ch er ca bredden af et tegn, så 45ch betyder omkring 45 tegn pr. linje */
+    max-width: 55ch;
 }
 
 /* Kuffert-kort */
@@ -342,7 +297,7 @@ main {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 80px; /* Ændre gab mellem portræt og kuffert */
+  margin-top: 80px; 
   flex-direction: row-reverse;
 }
 
@@ -353,9 +308,9 @@ align-self: flex-end;
 margin-bottom: -5px;
 }
 
-/*.kuffert-tekst {
+.kuffert-tekst {
   flex: 0 0 calc(50% - 25px - (var(--text-gap-large) / 2));
-}*/
+}
 
 
 .kuffert-tekst h3 {
@@ -401,7 +356,7 @@ height: 430px;
 object-fit: cover;
 }
 
-.lille-kort h3 {
+.lille-kort h1 {
 color: var(--color-primary);
   font-family: var(--font-secondary);
   font-size: var(--font-size-subheading);
@@ -425,9 +380,9 @@ color: var(--color-primary);
   max-width: 45ch;
 }
 
-/* CSS til projekt siden ( projekter.html ) */ 
+/* CSS til projekt siden ( projekter.html )*/ 
 
-.projekt-tekst h3 {
+.projekt-tekst h1 {
   color: var(--color-primary);
   font-family: var(--font-secondary);
   font-size: var(--font-size-subheading);
@@ -528,8 +483,6 @@ color: var(--color-button-text)
 
 
 /* CSS til kontaktsiden */ 
-
-/* Selve Rammen */
 
 .boardingpas {
   display: flex;
@@ -633,9 +586,6 @@ color: var(--color-accent);
     margin: 0 0 var(--text-gap-small);
 }
 
-/* CSS til overskriften */
-
-/* Hovedoverskrift */
 
 .kontakt-tekst h1 {
     font-family: var(--font-primary);
@@ -645,7 +595,6 @@ color: var(--color-accent);
     margin: 0 0 var(--text-gap-medium);
 }
 
-/* Brødtekst */
 
 .broedtekst-kontakt {
     font-family: var(--font-secondary);
@@ -663,12 +612,6 @@ color: var(--color-accent);
   grid-template-columns: 1fr 1fr;
   gap: var(--hero-gap);
 }
-
-/*.projekt-hero img {
-max-width: 400px;
-justify-self: end;
-margin-right: -45px;
-}*/
 
 .projekt-info {
   background-color: var(--color-button-text);
@@ -700,7 +643,7 @@ margin-right: -45px;
   letter-spacing: 0.15em;
 }
 
-/* Listen: tre lige store kolonner */
+
 .info-felter {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -709,20 +652,20 @@ margin-right: -45px;
   padding: 12px 0;
 }
 
-/* Hvert par (dt + dd): en lille blok */
+
 .info-felter div {
   display: grid;
-  justify-content: start;   /* blokken står midt i kolonnen */
-  justify-items: start;      /* navn og værdi starter samme sted */
+  justify-content: start;   
+  justify-items: start;      
   padding: 4px 20px;
 }
 
-/* Stiplede streger mellem kolonnerne */
+
 .info-felter div + div {
   border-left: 2px dashed var(--color-text-muted);
 }
 
-/* Navn og værdi */
+
 .info-felter dt {
   color: var(--color-primary);
   line-height: 1.2;
@@ -741,7 +684,7 @@ margin-right: -45px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 40px; /* Ændre gab mellem portræt og kuffert */
+  margin-top: 40px; 
   gap: 40px;
 }
 
@@ -878,7 +821,7 @@ margin-right: -45px;
   margin-top: auto;
 }
 
-/* Linjer under menupunkter */
+/* Menupunkter */
 
 nav a.aktiv {
   color: var(--color-accent);
@@ -890,17 +833,7 @@ nav a.aktiv {
 
 /* Media Query */ 
 
-/* =====================================================
-   MEDIA QUERIES
-   Rækkefølge: store skærme først, mindre skærme senere.
-   1) max-width 1100px  (tablet og ned)
-   2) max-width 820px   (mini tablet og ned)
-   3) max-width 600px   (mobil)
-   4) stempler: egne intervaller, der ikke overlapper
-   ===================================================== */
-
-
-/* ---------- 1) Tablet: op til 1100px ---------- */
+/* Tablet: op til 1100px */
 
 @media (max-width: 1100px) {
 
@@ -908,7 +841,7 @@ nav a.aktiv {
     --page-padding: 40px;
     --hero-gap: 32px;
     --nav-gap: 28px;
-    --font-size-heading: 40px;   /* ændret fra 44px */
+    --font-size-heading: 40px;   
     --font-size-subheading: 22px;
     --font-size-body: 18px;
   }
@@ -950,16 +883,15 @@ nav a.aktiv {
 }
 
 
-/* ---------- 2) Mini tablet: op til 820px ---------- */
+/* Mini tablet: op til 820px */
 
 @media (max-width: 820px) {
 
-  /* Projektkort: to kolonner i stedet for tre */
   .card-projekter {
     grid-template-columns: 1fr 1fr;
   }
 
-  /* Boardingpas: samme stablede design som på mobil */
+  
   .boardingpas {
     flex-direction: column;
     background-color: var(--color-button-text);
@@ -1049,11 +981,11 @@ nav a.aktiv {
 }
 
 
-/* ---------- 3) Mobil: op til 600px ---------- */
+/* Mobil: op til 600px */
 
 @media (max-width: 600px) {
 
-  /* 1. Variabler: mindre luft og mindre tekst overalt */
+  
   :root {
     --page-padding: 20px;
     --page-top: 24px;
@@ -1066,7 +998,6 @@ nav a.aktiv {
     --font-size-logo: 20px;
   }
 
-  /* 2. Ingen sidelæns scroll */
   img {
     max-width: 100%;
   }
@@ -1076,10 +1007,10 @@ nav a.aktiv {
   }
 
   body {
-    overflow-x: hidden; /* sikkerhedsnet */
+    overflow-x: hidden; 
   }
 
-  /* 3. Header: logo og navn øverst, menu under */
+  
   header {
     flex-wrap: wrap;
     row-gap: 8px;
@@ -1093,7 +1024,7 @@ nav a.aktiv {
     width: 100%;
   }
 
-  /* 4. To kolonner bliver til én */
+  
   .hero,
   .intro,
   .to-kort,
@@ -1108,7 +1039,7 @@ nav a.aktiv {
     border-top: 2px dashed var(--color-text-muted);
   }
 
-  /* 5. Rækker bliver til kolonner */
+  
   .kuffert-kort,
   .projekt-beskrivelse,
   .boardingpas {
@@ -1125,7 +1056,6 @@ nav a.aktiv {
     height: 300px;
   }
 
-  /* 6. Forside: knappen står under billedet, som i Figma */
   .hero {
     gap: 0;
   }
@@ -1150,7 +1080,6 @@ nav a.aktiv {
     justify-self: start;
   }
 
-  /* 7. Om mig */
   .profil-ramme {
     padding: 16px;
   }
@@ -1171,7 +1100,6 @@ nav a.aktiv {
     padding: 20px;
   }
 
-  /* 8. Projektsider: label og knapper */
   .projekt-billede {
     justify-self: center;
     margin-right: 0;
@@ -1200,9 +1128,9 @@ nav a.aktiv {
 }
 
 
-/* ---------- 4) Stempler: egne intervaller (overlapper ikke) ---------- */
+/* Stemplers egne placeringer */
 
-/* 821px til 1100px (iPad Pro og små skærme) */
+/* 821px til 1100px */
 @media (min-width: 821px) and (max-width: 1100px) {
   .projekt-billede .stempel-pentool        { top: 48%; }
   .projekt-billede .stempel-fotoredigering { top: 43%; }
@@ -1212,7 +1140,7 @@ nav a.aktiv {
   .projekt-billede .stempel-plakat         { top: 43%; }
 }
 
-/* 601px til 820px (iPad Mini) */
+/* 601px til 820px */
 @media (min-width: 601px) and (max-width: 820px) {
   .projekt-billede .stempel-pentool        { top: 23%; }
   .projekt-billede .stempel-fotoredigering { top: 28%; }
@@ -1222,7 +1150,7 @@ nav a.aktiv {
   .projekt-billede .stempel-plakat         { top: 23%; }
 }
 
-/* Op til 600px (mobil): startværdier, tunes i iPhone 16 (393px) */
+/* Op til 600px */
 @media (max-width: 600px) {
   .projekt-billede .stempel-pentool        { top: 48%; }
   .projekt-billede .stempel-fotoredigering { top: 48%; }
